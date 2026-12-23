@@ -22,7 +22,6 @@ HTML, CSS e JavaScript puro. Sem framework, sem etapa de build e sem dependênci
 index.html   Marcação, textos nos três idiomas e scripts da página
 index.css    Estilos, incluindo os dois temas
 image/       Foto, favicon e ícones SVG
-CNAME        Domínio personalizado do GitHub Pages
 ```
 
 ## Rodando localmente
@@ -39,7 +38,7 @@ Os textos ficam no objeto `translations`, dentro do `<script>` no fim do `index.
 
 ## Publicação
 
-O site é publicado pelo GitHub Pages a partir da branch `master`, no domínio definido em `CNAME`.
+O site é publicado pelo Cloudflare Pages a cada commit na branch `master`. O domínio e o redirecionamento de `www` são configurados no painel da Cloudflare.
 
 ## Contato
 
